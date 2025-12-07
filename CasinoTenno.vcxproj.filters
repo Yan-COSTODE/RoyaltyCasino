@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Fichiers sources">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Fichiers de ressources">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Fichiers sources\Tutorials">
+      <UniqueIdentifier>{80fcec13-db8f-4bf9-8e82-2e392413e040}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Tutorials">
+      <UniqueIdentifier>{829ee74b-6d96-4fdb-8c19-8eff930ab229}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlackJack.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="StateMachine.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="AssetManager.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="InputManager.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="SplashState.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="MainMenuState.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="PauseState.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="GameOverState.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="BlackjackState.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayerStats.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="DealerAI.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayerAI.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="Card.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Fichiers sources\Tutorials</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="State.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="StateMachine.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetManager.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="InputManager.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="DEFINITIONS.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="SplashState.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="MainMenuState.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="PauseState.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="GameOverState.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="BlackjackState.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerStats.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="DealerAI.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerAI.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="Card.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.hpp">
+      <Filter>Fichiers d%27en-tête\Tutorials</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

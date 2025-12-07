@@ -1,0 +1,107 @@
+﻿  Animation.cpp
+G:\Bachelor\BLOC 1\CasinoTenno\Animation.cpp(11,62): warning C4244: '=': conversion from 'float' to 'T', possible loss of data
+          with
+          [
+              T=int
+          ]
+G:\Bachelor\BLOC 1\CasinoTenno\Animation.cpp(12,63): warning C4244: '=': conversion from 'float' to 'T', possible loss of data
+          with
+          [
+              T=int
+          ]
+  AssetManager.cpp
+  BlackJack.cpp
+G:\Bachelor\BLOC 1\CasinoTenno\BlackJack.cpp(7,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackJack.cpp(7,10): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  BlackjackState.cpp
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(88,37): warning C4244: 'argument': conversion from 'double' to 'unsigned int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(90,26): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(91,23): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(92,25): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(93,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(94,27): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(95,26): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(96,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(97,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(98,23): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(99,22): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(100,25): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(101,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(102,28): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(103,33): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(104,28): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(105,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(106,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(112,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(204,41): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(214,41): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(221,142): warning C4305: 'argument': truncation from 'double' to 'float'
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(222,167): warning C4305: 'argument': truncation from 'double' to 'float'
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(223,158): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(224,188): warning C4305: 'argument': truncation from 'double' to 'float'
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(225,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(349,35): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(364,50): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(509,27): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(510,25): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(511,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(512,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(513,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(514,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(544,19): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(545,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(549,23): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(550,21): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(554,23): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(555,21): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(563,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(566,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(569,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(572,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(575,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(578,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\BlackjackState.cpp(600,178): warning C4244: '=': conversion from 'double' to 'sf::Uint8', possible loss of data
+  DealerAI.cpp
+  GameOverState.cpp
+  MainMenuState.cpp
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(39,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(40,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(41,20): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(42,28): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(43,27): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(78,19): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(79,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(80,22): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\MainMenuState.cpp(81,20): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  PauseState.cpp
+  Player.cpp
+G:\Bachelor\BLOC 1\CasinoTenno\Player.cpp(75,35): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  PlayerAI.cpp
+  PlayerStats.cpp
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(84,39): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(122,21): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(131,20): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(138,44): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(139,35): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(161,32): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(170,21): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(172,21): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(189,32): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(194,45): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(206,32): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(218,39): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(242,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(250,101): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(250,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(321,21): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(326,29): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(331,34): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(350,34): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(372,39): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(390,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(403,107): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Bachelor\BLOC 1\CasinoTenno\PlayerStats.cpp(403,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  SplashState.cpp
+  Generating Code...
+G:\Bachelor\BLOC 1\CasinoTenno\AssetManager.cpp(53): warning C4172: returning address of local variable or temporary: _music
+  CasinoTenno.vcxproj -> G:\Bachelor\BLOC 1\CasinoTenno\x64\Debug\CasinoTenno.exe
